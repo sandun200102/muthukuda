@@ -1,0 +1,634 @@
+{
+  "projects": [
+    {
+      "name": "Haritha Uyana Kundasale (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-01-01.webp",
+        "assets/project-01-02.webp",
+        "assets/project-01-03.webp",
+        "assets/project-01-04.webp",
+        "assets/project-01-05.webp",
+        "assets/project-01-06.webp",
+        "assets/project-01-07.webp",
+        "assets/project-01-08.webp",
+        "assets/project-01-09.webp",
+        "assets/project-01-10.webp",
+        "assets/project-01-11.webp",
+        "assets/project-01-12.webp",
+        "assets/project-01-13.webp"
+      ]
+    },
+    {
+      "name": "Hantana Road Kandy (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-02-01.webp",
+        "assets/project-02-02.webp",
+        "assets/project-02-03.webp",
+        "assets/project-02-04.webp",
+        "assets/project-02-05.webp",
+        "assets/project-02-06.webp",
+        "assets/project-02-07.webp",
+        "assets/project-02-08.webp",
+        "assets/project-02-09.webp",
+        "assets/project-02-10.webp",
+        "assets/project-02-11.webp",
+        "assets/project-02-12.webp",
+        "assets/project-02-13.webp",
+        "assets/project-02-14.webp",
+        "assets/project-02-15.webp",
+        "assets/project-02-16.webp",
+        "assets/project-02-17.webp",
+        "assets/project-02-18.webp",
+        "assets/project-02-19.webp",
+        "assets/project-02-20.webp",
+        "assets/project-02-21.webp",
+        "assets/project-02-22.webp",
+        "assets/project-02-23.webp",
+        "assets/project-02-24.webp",
+        "assets/project-02-25.webp"
+      ]
+    },
+    {
+      "name": "Kumbiyangoda Road, Matale (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-03-01.webp",
+        "assets/project-03-02.webp",
+        "assets/project-03-03.webp",
+        "assets/project-03-04.webp",
+        "assets/project-03-05.webp",
+        "assets/project-03-06.webp",
+        "assets/project-03-07.webp",
+        "assets/project-03-08.webp",
+        "assets/project-03-09.webp",
+        "assets/project-03-10.webp",
+        "assets/project-03-11.webp"
+      ]
+    },
+    {
+      "name": "Kotuwegedara Road, Matale (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-04-01.webp",
+        "assets/project-04-02.webp",
+        "assets/project-04-03.webp",
+        "assets/project-04-04.webp",
+        "assets/project-04-05.webp",
+        "assets/project-04-06.webp",
+        "assets/project-04-07.webp",
+        "assets/project-04-08.webp",
+        "assets/project-04-09.webp",
+        "assets/project-04-10.webp",
+        "assets/project-04-11.webp",
+        "assets/project-04-12.webp",
+        "assets/project-04-13.webp",
+        "assets/project-04-14.webp",
+        "assets/project-04-15.webp",
+        "assets/project-04-16.webp",
+        "assets/project-04-17.webp",
+        "assets/project-04-18.webp",
+        "assets/project-04-19.webp"
+      ]
+    },
+    {
+      "name": "Puttalam Road, Wariyapola (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-05-01.webp",
+        "assets/project-05-02.webp",
+        "assets/project-05-03.webp",
+        "assets/project-05-04.webp",
+        "assets/project-05-05.webp",
+        "assets/project-05-06.webp",
+        "assets/project-05-07.webp",
+        "assets/project-05-08.webp",
+        "assets/project-05-09.webp",
+        "assets/project-05-10.webp",
+        "assets/project-05-11.webp",
+        "assets/project-05-12.webp",
+        "assets/project-05-13.webp"
+      ]
+    },
+    {
+      "name": "Kandy Road, Gelioya (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-06-01.webp",
+        "assets/project-06-02.webp",
+        "assets/project-06-03.webp",
+        "assets/project-06-04.webp",
+        "assets/project-06-05.webp"
+      ]
+    },
+    {
+      "name": "Renovation Aniwatta Kandy",
+      "status": "Completed",
+      "images": [
+        "assets/project-07-01.webp",
+        "assets/project-07-02.webp",
+        "assets/project-07-03.webp",
+        "assets/project-07-04.webp",
+        "assets/project-07-05.webp",
+        "assets/project-07-06.webp",
+        "assets/project-07-07.webp",
+        "assets/project-07-08.webp",
+        "assets/project-07-09.webp",
+        "assets/project-07-10.webp",
+        "assets/project-07-11.webp",
+        "assets/project-07-12.webp",
+        "assets/project-07-13.webp",
+        "assets/project-07-14.webp",
+        "assets/project-07-15.webp"
+      ]
+    },
+    {
+      "name": "Lewalla Road, Kandy (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-08-01.webp",
+        "assets/project-08-02.webp",
+        "assets/project-08-03.webp",
+        "assets/project-08-04.webp",
+        "assets/project-08-05.webp",
+        "assets/project-08-06.webp",
+        "assets/project-08-07.webp",
+        "assets/project-08-08.webp",
+        "assets/project-08-09.webp"
+      ]
+    },
+    {
+      "name": "Peradeniya Road Gohagoda",
+      "status": "Completed",
+      "images": [
+        "assets/project-09-01.webp",
+        "assets/project-09-02.webp",
+        "assets/project-09-03.webp",
+        "assets/project-09-04.webp",
+        "assets/project-09-05.webp",
+        "assets/project-09-06.webp",
+        "assets/project-09-07.webp",
+        "assets/project-09-08.webp",
+        "assets/project-09-09.webp",
+        "assets/project-09-10.webp",
+        "assets/project-09-11.webp",
+        "assets/project-09-12.webp",
+        "assets/project-09-13.webp",
+        "assets/project-09-14.webp",
+        "assets/project-09-15.webp",
+        "assets/project-09-16.webp",
+        "assets/project-09-17.webp",
+        "assets/project-09-18.webp",
+        "assets/project-09-19.webp",
+        "assets/project-09-20.webp",
+        "assets/project-09-21.webp",
+        "assets/project-09-22.webp",
+        "assets/project-09-23.webp",
+        "assets/project-09-24.webp",
+        "assets/project-09-25.webp",
+        "assets/project-09-26.webp",
+        "assets/project-09-27.webp"
+      ]
+    },
+    {
+      "name": "Golf Club Digana, Kandy",
+      "status": "Completed",
+      "images": [
+        "assets/project-10-01.webp",
+        "assets/project-10-02.webp",
+        "assets/project-10-03.webp",
+        "assets/project-10-04.webp",
+        "assets/project-10-05.webp",
+        "assets/project-10-06.webp"
+      ]
+    },
+    {
+      "name": "Pamunuwa Road Dawlagala",
+      "status": "Completed",
+      "images": [
+        "assets/project-11-01.webp",
+        "assets/project-11-02.webp",
+        "assets/project-11-03.webp",
+        "assets/project-11-04.webp",
+        "assets/project-11-05.webp",
+        "assets/project-11-06.webp",
+        "assets/project-11-07.webp",
+        "assets/project-11-08.webp",
+        "assets/project-11-09.webp",
+        "assets/project-11-10.webp",
+        "assets/project-11-11.webp",
+        "assets/project-11-12.webp",
+        "assets/project-11-13.webp",
+        "assets/project-11-14.webp",
+        "assets/project-11-15.webp",
+        "assets/project-11-16.webp",
+        "assets/project-11-17.webp"
+      ]
+    },
+    {
+      "name": "Kundasale, Kandy (M E C)",
+      "status": "Completed",
+      "images": [
+        "assets/project-12-01.webp",
+        "assets/project-12-02.webp",
+        "assets/project-12-03.webp",
+        "assets/project-12-04.webp",
+        "assets/project-12-05.webp",
+        "assets/project-12-06.webp",
+        "assets/project-12-07.webp",
+        "assets/project-12-08.webp",
+        "assets/project-12-09.webp",
+        "assets/project-12-10.webp",
+        "assets/project-12-11.webp",
+        "assets/project-12-12.webp",
+        "assets/project-12-13.webp",
+        "assets/project-12-14.webp",
+        "assets/project-12-15.webp",
+        "assets/project-12-16.webp",
+        "assets/project-12-17.webp",
+        "assets/project-12-18.webp",
+        "assets/project-12-19.webp"
+      ]
+    },
+    {
+      "name": "Sangaraja Mawatha Kandy (Renovation - Hotel)",
+      "status": "Completed",
+      "images": [
+        "assets/project-13-01.webp",
+        "assets/project-13-02.webp",
+        "assets/project-13-03.webp",
+        "assets/project-13-04.webp"
+      ]
+    },
+    {
+      "name": "Wariyagala Galaha Villa project",
+      "status": "Completed",
+      "images": [
+        "assets/project-14-01.webp",
+        "assets/project-14-02.webp",
+        "assets/project-14-03.webp",
+        "assets/project-14-04.webp",
+        "assets/project-14-05.webp",
+        "assets/project-14-06.webp",
+        "assets/project-14-07.webp",
+        "assets/project-14-08.webp",
+        "assets/project-14-09.webp",
+        "assets/project-14-10.webp"
+      ]
+    },
+    {
+      "name": "Matale Project - Malwatta Road (M E C)",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-15-01.webp",
+        "assets/project-15-02.webp",
+        "assets/project-15-03.webp",
+        "assets/project-15-04.webp"
+      ]
+    },
+    {
+      "name": "Kandy Gelioya Project (M E C)",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-16-01.webp",
+        "assets/project-16-02.webp",
+        "assets/project-16-03.webp",
+        "assets/project-16-04.webp",
+        "assets/project-16-05.webp",
+        "assets/project-16-06.webp",
+        "assets/project-16-07.webp"
+      ]
+    },
+    {
+      "name": "Matale Kumbiyangoda road (M E C)",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-17-01.webp",
+        "assets/project-17-02.webp",
+        "assets/project-17-03.webp",
+        "assets/project-17-04.webp",
+        "assets/project-17-05.webp"
+      ]
+    },
+    {
+      "name": "Ranawana Road Katugastota",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-18-01.webp",
+        "assets/project-18-02.webp",
+        "assets/project-18-03.webp",
+        "assets/project-18-04.webp"
+      ]
+    },
+    {
+      "name": "Galkanda Road Aniwatta Villa project",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-19-01.webp",
+        "assets/project-19-02.webp",
+        "assets/project-19-03.webp",
+        "assets/project-19-04.webp",
+        "assets/project-19-05.webp",
+        "assets/project-19-06.webp",
+        "assets/project-19-07.webp",
+        "assets/project-19-08.webp",
+        "assets/project-19-09.webp",
+        "assets/project-19-10.webp",
+        "assets/project-19-11.webp",
+        "assets/project-19-12.webp",
+        "assets/project-19-13.webp",
+        "assets/project-19-14.webp",
+        "assets/project-19-15.webp",
+        "assets/project-19-16.webp",
+        "assets/project-19-17.webp",
+        "assets/project-19-18.webp",
+        "assets/project-19-19.webp",
+        "assets/project-19-20.webp",
+        "assets/project-19-21.webp",
+        "assets/project-19-22.webp",
+        "assets/project-19-23.webp",
+        "assets/project-19-24.webp",
+        "assets/project-19-25.webp",
+        "assets/project-19-26.webp",
+        "assets/project-19-27.webp",
+        "assets/project-19-28.webp",
+        "assets/project-19-29.webp",
+        "assets/project-19-30.webp",
+        "assets/project-19-31.webp",
+        "assets/project-19-32.webp",
+        "assets/project-19-33.webp"
+      ]
+    },
+    {
+      "name": "Heerassagala Road Kandy (M E C)",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-20-01.webp",
+        "assets/project-20-02.webp",
+        "assets/project-20-03.webp",
+        "assets/project-20-04.webp",
+        "assets/project-20-05.webp",
+        "assets/project-20-06.webp",
+        "assets/project-20-07.webp",
+        "assets/project-20-08.webp",
+        "assets/project-20-09.webp",
+        "assets/project-20-10.webp"
+      ]
+    },
+    {
+      "name": "Wattegama Road Katugastota (M E C)",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-21-01.webp",
+        "assets/project-21-02.webp",
+        "assets/project-21-03.webp",
+        "assets/project-21-04.webp",
+        "assets/project-21-05.webp",
+        "assets/project-21-06.webp",
+        "assets/project-21-07.webp",
+        "assets/project-21-08.webp",
+        "assets/project-21-09.webp",
+        "assets/project-21-10.webp",
+        "assets/project-21-11.webp",
+        "assets/project-21-12.webp",
+        "assets/project-21-13.webp",
+        "assets/project-21-14.webp",
+        "assets/project-21-15.webp"
+      ]
+    },
+    {
+      "name": "Heerassagala Road Kandy (M E C)",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-22-01.webp",
+        "assets/project-22-02.webp",
+        "assets/project-22-03.webp",
+        "assets/project-22-04.webp",
+        "assets/project-22-05.webp",
+        "assets/project-22-06.webp",
+        "assets/project-22-07.webp",
+        "assets/project-22-08.webp",
+        "assets/project-22-09.webp",
+        "assets/project-22-10.webp"
+      ]
+    },
+    {
+      "name": "Duchwath State Ranagal - Residential villa",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-23-01.webp",
+        "assets/project-23-02.webp",
+        "assets/project-23-03.webp",
+        "assets/project-23-04.webp",
+        "assets/project-23-05.webp",
+        "assets/project-23-06.webp",
+        "assets/project-23-07.webp",
+        "assets/project-23-08.webp",
+        "assets/project-23-09.webp"
+      ]
+    },
+    {
+      "name": "Pichchamal Watta Road, Ampitiya",
+      "status": "Ongoing",
+      "images": [
+        "assets/project-24-01.webp",
+        "assets/project-24-02.webp",
+        "assets/project-24-03.webp",
+        "assets/project-24-04.webp",
+        "assets/project-24-05.webp",
+        "assets/project-24-06.webp",
+        "assets/project-24-07.webp",
+        "assets/project-24-08.webp",
+        "assets/project-24-09.webp",
+        "assets/project-24-10.webp",
+        "assets/project-24-11.webp",
+        "assets/project-24-12.webp",
+        "assets/project-24-13.webp",
+        "assets/project-24-14.webp",
+        "assets/project-24-15.webp",
+        "assets/project-24-16.webp",
+        "assets/project-24-17.webp",
+        "assets/project-24-18.webp",
+        "assets/project-24-19.webp",
+        "assets/project-24-20.webp"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Danu D",
+      "text": "Muthukuda took over a second-storey build while the client was living abroad. The client praised the team’s communication, finishes and on-time delivery."
+    },
+    {
+      "name": "Dulara Nanayakkara",
+      "text": "The team consulted engineering specialists to build a new home on sloping land in Kandy. The client highlighted the care taken with safety and workmanship."
+    },
+    {
+      "name": "Kushan Chanidu",
+      "text": "The client praised the team’s skill and said the finish of the new home exceeded expectations."
+    },
+    {
+      "name": "Aruna Samarakoon",
+      "text": "The client’s home took one year to build. They praised the site supervision, masonry, plastering and waterproofing."
+    },
+    {
+      "name": "Anjula Kumarathunga",
+      "text": "After comparing contractors in Kandy, the client chose Muthukuda for a two-storey home and was pleased with the price and finish."
+    },
+    {
+      "name": "SL tube",
+      "text": "The reviewer recommended Asanka and his team for their reliability and professionalism."
+    },
+    {
+      "name": "Nawarathna Bandara",
+      "text": "The reviewer valued the flexibility, workmanship and help with statutory requirements during their home build."
+    },
+    {
+      "name": "Gayani Udari",
+      "text": "The client praised the team’s efficiency and said the work finished on schedule and within budget."
+    },
+    {
+      "name": "Palitha Wijewardhna",
+      "text": "The reviewer recommended the company for its reliability on construction work in Kandy."
+    },
+    {
+      "name": "Virasha Kavindi",
+      "text": "The client appreciated early advice, close collaboration and completion within budget during difficult conditions."
+    },
+    {
+      "name": "rasika kodithuwakku",
+      "text": "The client praised the team for keeping the new home build moving despite nationwide material shortages."
+    },
+    {
+      "name": "Aruna Ratnavibusshana",
+      "text": "The homeowner praised the quality of the finished home and the team’s professional approach."
+    },
+    {
+      "name": "Abeysinghe Pag",
+      "text": "The reviewer recommended the company as a contractor they trust."
+    },
+    {
+      "name": "Nirosha Herath",
+      "text": "The reviewer highlighted the friendly staff, professional work and quality finishes."
+    },
+    {
+      "name": "Chandra Ekanayake",
+      "text": "The reviewer praised the service and the professionalism of the team in Kandy."
+    },
+    {
+      "name": "Shanika Kottahachchi",
+      "text": "The reviewer recommended the team for its reliability."
+    },
+    {
+      "name": "Adisha De Alwis",
+      "text": "The reviewer recommended the company and highlighted the owner’s professional qualifications."
+    },
+    {
+      "name": "Tharanga Bandara",
+      "text": "The reviewer praised the contractor’s experience and professional work."
+    },
+    {
+      "name": "Nishara Herath",
+      "text": "The reviewer highlighted the team’s responsiveness, quality and professionalism."
+    },
+    {
+      "name": "Kumara Dasa",
+      "text": "The reviewer praised the service."
+    },
+    {
+      "name": "Jagath Samarakoon",
+      "text": ""
+    },
+    {
+      "name": "Lakshika Wijeratne",
+      "text": ""
+    },
+    {
+      "name": "Sumedha Suranga",
+      "text": ""
+    },
+    {
+      "name": "Madushan Gayaneetha",
+      "text": "The reviewer highlighted the team’s professionalism."
+    },
+    {
+      "name": "Nadeesha Maduwanthi",
+      "text": ""
+    },
+    {
+      "name": "NHK Karunarathne",
+      "text": "The reviewer praised responsiveness, quality, professionalism and value."
+    }
+  ],
+  "brands": [
+    "Tokyo Super Cement",
+    "Sanstha Cement",
+    "Nippon Cement",
+    "Lanwa Steel",
+    "Melwa Steel",
+    "Dulux Paint",
+    "Multilac Paint",
+    "Nippon Paint",
+    "JAT Paint",
+    "Finex Paint",
+    "Royal Ceramics",
+    "LANKATILES",
+    "Uncommon Homes",
+    "Orange Electric",
+    "Kelani Cables",
+    "Gurind Glass",
+    "Globe Glass",
+    "Kevilton"
+  ],
+  "services": [
+    {
+      "id": "service-1",
+      "image": "assets/service-1.webp",
+      "title": "Design and Planning",
+      "text": "Architects and designers work from your brief to develop architectural plans, 3D renderings and virtual walkthroughs so you can review the proposal before work begins."
+    },
+    {
+      "id": "service-2",
+      "image": "assets/service-2.webp",
+      "title": "Residential Construction",
+      "text": "Custom homes from contemporary urban designs to traditional country retreats. The team works with you from architectural planning through interior finishes."
+    },
+    {
+      "id": "service-3",
+      "image": "assets/service-2.webp",
+      "title": "Commercial Construction",
+      "text": "Offices, retail spaces, restaurants and hospitality projects. Planning covers how the space will be used, safety requirements, materials and the build schedule."
+    },
+    {
+      "id": "service-4",
+      "image": "assets/service-3.webp",
+      "title": "Renovations and Remodeling",
+      "text": "Kitchen and bathroom upgrades, whole-home remodeling and structural alterations. Work can include demolition, plumbing, electrical updates and interior design."
+    },
+    {
+      "id": "service-5",
+      "image": "assets/service-4.webp",
+      "title": "Project Management",
+      "text": "Dedicated managers coordinate subcontractors, schedules and costs through each stage of construction."
+    },
+    {
+      "id": "service-6",
+      "image": "assets/service-5.webp",
+      "title": "Sustainable Construction",
+      "text": "Energy-efficient systems, responsible material choices and measures to reduce waste. The team can also advise on green building requirements, including LEED."
+    },
+    {
+      "id": "service-7",
+      "image": "assets/service-6.webp",
+      "title": "Interior Design and Finishes",
+      "text": "Guidance on materials, colours, fixtures and furnishings to create rooms that suit your style and everyday needs."
+    }
+  ],
+  "story": "Muthukuda Engineering & Construction (Pvt) Ltd is based in Kandy and undertakes construction across Sri Lanka. The company states that it is registered with the Construction Industry Development Authority (CIDA) and has completed more than 50 projects.",
+  "intro": [
+    "Muthukuda Engineering & Construction (Pvt) Ltd works on residential and commercial buildings across Sri Lanka. Services also cover project management, architectural, interior and structural design, bills of quantities, cost estimates and council approvals.",
+    "The company highlights modular building, 3D printing and smart construction technologies as developments that can improve design and delivery."
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1013137.0176339599!2d80.607512!3d7.290064!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae3679f4e29236d%3A0x2b63e58fb75aa14f!2sMuthukuda%20Engineering%20and%20Construction%20(Pvt)%20Ltd!5e0!3m2!1sen!2slk!4v1737178813004!5m2!1sen!2slk"
+}
